@@ -45,7 +45,7 @@
 >> ***
 >> <br><br>
 >> ## e. Configurando o VSCode:
->> Para acessar seus repositórios, acesse o menu de **""**
+>> Para acessar seus repositórios, na página inicial do IDE ou no menu de **"Controle do Código-Fonte"** - terceira opção de cima para baixo no menu lateral - clique no botão de clonar repositório
 >> <br><br>![Passo 1](https://user-images.githubusercontent.com/107020621/184471487-31da46a6-f6ab-4488-918e-e0f233d97f9e.png)
 >> <br><br>![Passo 2](https://user-images.githubusercontent.com/107020621/184471499-b08770f5-203b-46c9-bf68-fd1a1c92416b.png)
 >> <br><br>![Passo 3](https://user-images.githubusercontent.com/107020621/184471501-a5dad9eb-3b09-4f90-9cce-a5ff42ed3f10.png)
