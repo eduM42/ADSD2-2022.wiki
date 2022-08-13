@@ -24,26 +24,40 @@
 >> <br><br><br>  
 >> ***
 >> <br><br>
->> Para que 
-<br><br>![git pg1](https://user-images.githubusercontent.com/107020621/184471132-34237a91-ed61-4557-b123-bc508b7d74e0.png)
-<br><br>![git pg5](https://user-images.githubusercontent.com/107020621/184471155-b246d9d7-8702-47ad-a852-e615d8a2f97d.png)
-<br><br>![git lstpg](https://user-images.githubusercontent.com/107020621/184471178-1ddab93c-5afb-48bd-ac1a-3f4d9280e974.png)
-
-<br><br>![executar](https://user-images.githubusercontent.com/107020621/184471195-43bd510d-be42-4cfc-8218-e6f0d62aae6f.png)
-<br><br>![comandos cmd](https://user-images.githubusercontent.com/107020621/184471246-03e7374f-a093-4bc3-8a0b-3d3a21c4370d.png)
-
-<br><br>![Passo 1](https://user-images.githubusercontent.com/107020621/184471487-31da46a6-f6ab-4488-918e-e0f233d97f9e.png)
-<br><br>![Passo 2](https://user-images.githubusercontent.com/107020621/184471499-b08770f5-203b-46c9-bf68-fd1a1c92416b.png)
-<br><br>![Passo 3](https://user-images.githubusercontent.com/107020621/184471501-a5dad9eb-3b09-4f90-9cce-a5ff42ed3f10.png)
-<br><br>![Passo 4](https://user-images.githubusercontent.com/107020621/184471502-c8eb94eb-6fca-4329-93e1-4a1bc3aac0f7.png)
-<br><br>![Passo 5](https://user-images.githubusercontent.com/107020621/184471508-a04e32e0-533b-42b1-804c-c2d7ab0f73be.png)
-<br><br>![Passo 6](https://user-images.githubusercontent.com/107020621/184471513-b37dc9eb-7c72-45f9-81ef-5f19ab996323.png)
-<br><br>![Passo 7](https://user-images.githubusercontent.com/107020621/184471515-6f661fd6-91bd-4386-b694-89d105460ccd.png)
-<br><br>![Passo 8](https://user-images.githubusercontent.com/107020621/184471518-14c3c381-4081-4890-bb76-f309e5f1ba3f.png)
-<br><br>![Passo 9](https://user-images.githubusercontent.com/107020621/184471521-14303ebc-e230-4923-86c9-56ab6799ee2c.png)
-<br><br>![Passo 10](https://user-images.githubusercontent.com/107020621/184471524-7199b11d-a0f1-44ed-a14f-1db70978b9ea.png)
-<br><br>![Passo 11](https://user-images.githubusercontent.com/107020621/184471526-7bd3339a-44fc-48aa-9bd7-768348959556.png)
-<br><br>![Passo 12](https://user-images.githubusercontent.com/107020621/184471457-f8375b4e-df72-4718-94cb-3bf798d278ec.png)
+>> ## 2. Instalando o Git:
+>> Baixe o instalador do [Git](https://drive.google.com/drive/u/1/folders/1mBJZnLwhu6QP0ArViZDn69He67f0NEIf) e prossiga sem alterar a maioria das opções - a não ser que saiba o que está fazendo -, apertando o botão **"Next"**. 
+>> <br><br>![git pg1](https://user-images.githubusercontent.com/107020621/184471132-34237a91-ed61-4557-b123-bc508b7d74e0.png)
+>> <br><br>
+>> Na quinta página da instalação, caso queira, altere o aplicativo padrão para o VSCode.
+>> <br><br>![git pg5](https://user-images.githubusercontent.com/107020621/184471155-b246d9d7-8702-47ad-a852-e615d8a2f97d.png)
+>> <br><br>
+>> Não é necessário deixar marcadas as opções no fim da instalação, mas mantê-las marcadas não afetam a instalação negativamente. 
+>> <br><br>![git lstpg](https://user-images.githubusercontent.com/107020621/184471178-1ddab93c-5afb-48bd-ac1a-3f4d9280e974.png)
+>> ### 2.1. Configurar o Git
+>> Mais uma vez, abra o menu de **"Executar"** com as teclas **"Windows + R"**, digite **"cmd"** e, por fim, pressione **"Enter"**. 
+>> <br><br>![executar](https://user-images.githubusercontent.com/107020621/184471195-43bd510d-be42-4cfc-8218-e6f0d62aae6f.png)
+>> <br><br>
+>> Para configurar as credenciais de identificação do Git, execute os comandos:
+>> <br> `git config --global user.email "exemplo@exemplo.com"` - Altere o **"exemplo@exemplo.com"** para qualquer email que deseje, mantendo as aspas.
+>> <br> `git config --global user.name "nome"` - Altere o **"nome"** para qualquer nome que deseje, mantendo as aspas.
+>> <br><br>![comandos cmd](https://user-images.githubusercontent.com/107020621/184471246-03e7374f-a093-4bc3-8a0b-3d3a21c4370d.png)
+>> <br><br><br>  
+>> ***
+>> <br><br>
+>> ## e. Configurando o VSCode:
+>> Para acessar seus repositórios, acesse o menu de **""**
+>> <br><br>![Passo 1](https://user-images.githubusercontent.com/107020621/184471487-31da46a6-f6ab-4488-918e-e0f233d97f9e.png)
+>> <br><br>![Passo 2](https://user-images.githubusercontent.com/107020621/184471499-b08770f5-203b-46c9-bf68-fd1a1c92416b.png)
+>> <br><br>![Passo 3](https://user-images.githubusercontent.com/107020621/184471501-a5dad9eb-3b09-4f90-9cce-a5ff42ed3f10.png)
+>> <br><br>![Passo 4](https://user-images.githubusercontent.com/107020621/184471502-c8eb94eb-6fca-4329-93e1-4a1bc3aac0f7.png)
+>> <br><br>![Passo 5](https://user-images.githubusercontent.com/107020621/184471508-a04e32e0-533b-42b1-804c-c2d7ab0f73be.png)
+>> <br><br>![Passo 6](https://user-images.githubusercontent.com/107020621/184471513-b37dc9eb-7c72-45f9-81ef-5f19ab996323.png)
+>> <br><br>![Passo 7](https://user-images.githubusercontent.com/107020621/184471515-6f661fd6-91bd-4386-b694-89d105460ccd.png)
+>> <br><br>![Passo 8](https://user-images.githubusercontent.com/107020621/184471518-14c3c381-4081-4890-bb76-f309e5f1ba3f.png)
+>> <br><br>![Passo 9](https://user-images.githubusercontent.com/107020621/184471521-14303ebc-e230-4923-86c9-56ab6799ee2c.png)
+>> <br><br>![Passo 10](https://user-images.githubusercontent.com/107020621/184471524-7199b11d-a0f1-44ed-a14f-1db70978b9ea.png)
+>> <br><br>![Passo 11](https://user-images.githubusercontent.com/107020621/184471526-7bd3339a-44fc-48aa-9bd7-768348959556.png)
+>> <br><br>![Passo 12](https://user-images.githubusercontent.com/107020621/184471457-f8375b4e-df72-4718-94cb-3bf798d278ec.png)
 
 
 
