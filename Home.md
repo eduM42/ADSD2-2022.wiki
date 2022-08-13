@@ -8,15 +8,23 @@
 >> <br><br>![pasta Mingw](https://user-images.githubusercontent.com/107020621/184470807-168fa5ed-3224-4676-8605-f184bc585dee.png)
 >> ***
 >> ### 1.1.1. Editando as variáveis de ambiente
->> Após realizar as etapas anteriores, é necessário incluir o diretório do executável do compilador no ambiente **"Path"** do Windows, que permite que outros aplicativos, como o VSCode achem os arquivos necessários. Para isso, vá na barra de pesquisas do Windows e digite **"Variáveis"** e selecione a opção **"Editar as variáveis de ambiente do sistema"**, como na imagem abaixo
+>> Após realizar as etapas anteriores, é necessário incluir o diretório do executável do compilador no ambiente **"Path"** do Windows, que permite que outros aplicativos, como o VSCode achem os arquivos necessários. Para isso, vá na barra de pesquisas do Windows e digite **"Variáveis"** e selecione a opção **"Editar as variáveis de ambiente do sistema"**, como na imagem abaixo:
 >> <br><br>![barra de pesquisa](https://user-images.githubusercontent.com/107020621/184470906-a073150b-8e03-4d56-b2a7-ff424c82145e.png)
+>> <br><br> Ao abrir o menu, selecione **"variávies de ambiente"**:
 >> <br><br>![Menu env var 1](https://user-images.githubusercontent.com/107020621/184470930-93c4d59b-8ed8-42b9-b5e6-b15c85761a1b.png)
+>> <br><br> Em seguida, selecione a opção **"Path"** e clique em **"Editar"**:
 >> <br><br>![Menu env var 2](https://user-images.githubusercontent.com/107020621/184470989-51fe5b33-4d28-4f7b-adfd-a8dc546bef07.png)
+>> <br><br> Clique em novo e adicione o caminho da pasta **"bin"** do compilador. (Caso tenha seguido os passos à risca, este caminho deve ser `C:\MinGW\mingw64\bin`
 >> <br><br>![Menu env var 3](https://user-images.githubusercontent.com/107020621/184471016-09eb7fb0-5406-4d8f-a532-4f2993ebe006.png)
+>> <br><br> Após realizar essas configurações, presisone OK para todos os menus abertos. Para confeir se o compilador foi instalado corretamente, pressione as teclas **"Windows + R"**, digite **"cmd"** no Executar e subsequentemente escreva o comando `git --version`. Caso tudo tenha corrido certo, deverá aparecer a seguinte mensagem:
 >> <br><br>![gcc --version](https://user-images.githubusercontent.com/107020621/184471070-f2c9f6d0-1445-46a1-b03c-4bb51e9607c2.png)
+>> ***
+>> Para executar os códigos em C diretamente pelo VSCode com a tecla **F6**, instale a extensão **"C/C++ Compile Run"** através do menu lateral das extensões.
 >> <br><br>![Extensao vscode](https://user-images.githubusercontent.com/107020621/184471027-63d1b719-0004-4a91-9d5f-c96b012ad42d.png)
-
-
+>> <br><br><br>  
+>> ***
+>> <br><br>
+>> Para que 
 <br><br>![git pg1](https://user-images.githubusercontent.com/107020621/184471132-34237a91-ed61-4557-b123-bc508b7d74e0.png)
 <br><br>![git pg5](https://user-images.githubusercontent.com/107020621/184471155-b246d9d7-8702-47ad-a852-e615d8a2f97d.png)
 <br><br>![git lstpg](https://user-images.githubusercontent.com/107020621/184471178-1ddab93c-5afb-48bd-ac1a-3f4d9280e974.png)
