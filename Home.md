@@ -16,7 +16,7 @@
 >> <br><br>![Menu env var 2](https://user-images.githubusercontent.com/107020621/184470989-51fe5b33-4d28-4f7b-adfd-a8dc546bef07.png)
 >> <br><br> Clique em novo e adicione o caminho da pasta **"bin"** do compilador. (Caso tenha seguido os passos à risca, este caminho deve ser `C:\MinGW\mingw64\bin`
 >> <br><br>![Menu env var 3](https://user-images.githubusercontent.com/107020621/184471016-09eb7fb0-5406-4d8f-a532-4f2993ebe006.png)
->> <br><br> Após realizar essas configurações, presisone OK para todos os menus abertos. Para confeir se o compilador foi instalado corretamente, pressione as teclas **"Windows + R"**, digite **"cmd"** no Executar e subsequentemente escreva o comando `git --version`. Caso tudo tenha corrido certo, deverá aparecer a seguinte mensagem:
+>> <br><br> Após realizar essas configurações, presisone OK para todos os menus abertos. Para confeir se o compilador foi instalado corretamente, pressione as teclas **"Windows + R"**, digite **"cmd"** no Executar e subsequentemente escreva o comando `gcc --version`. Caso tudo tenha corrido certo, deverá aparecer a seguinte mensagem:
 >> <br><br>![gcc --version](https://user-images.githubusercontent.com/107020621/184471070-f2c9f6d0-1445-46a1-b03c-4bb51e9607c2.png)
 >> ***
 >> Para executar os códigos em C diretamente pelo VSCode com a tecla **F6**, instale a extensão **"C/C++ Compile Run"** através do menu lateral das extensões.
